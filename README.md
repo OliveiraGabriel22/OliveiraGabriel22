@@ -28,19 +28,13 @@
 **Bancos de dados:**
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
-
-**Front-end:**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 **IA e Automação:**
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-7C3AED?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=flat-square)
 
-**Infra e Dados:**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square)
+**Dados:**
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 
 ### Projetos em destaque
