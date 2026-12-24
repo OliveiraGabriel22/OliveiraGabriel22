@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-de-oliveira-b614122a6/"><img src="https://img.shields.io/badge/LinkedIn-Gabriel_de_Oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:gabrieldev.deoliveira@gmail.com"><img src="https://img.shields.io/badge/E--mail-gabrieldev.deoliveira-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
