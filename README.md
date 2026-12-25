@@ -35,13 +35,13 @@
 
 **Dados:**
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-
+<!--
 ### Projetos em destaque
 
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [Disponibilidade de Ativos](https://github.com/OliveiraGabriel22/NOME-DO-REPO) | Painel web que calcula a disponibilidade de ativos monitorados a partir da API do Zabbix | ASP.NET Core (.NET 10), React |
-| [Agente de IA para WhatsApp](https://github.com/OliveiraGabriel22/NOME-DO-REPO) | Agente de atendimento automatizado para comércio, integrado ao WhatsApp | n8n, LLMs, Webhooks |
+| [Agente de IA para WhatsApp](https://github.com/OliveiraGabriel22/NOME-DO-REPO) | Agente de atendimento automatizado para comércio, integrado ao WhatsApp | n8n, LLMs, Webhooks | -->
 
 ### Estatísticas
 
